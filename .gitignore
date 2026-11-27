@@ -1,0 +1,26 @@
+# Visual Studio / MSBuild
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Git
+*.orig
